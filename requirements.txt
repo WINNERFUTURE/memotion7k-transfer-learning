@@ -1,0 +1,10 @@
+numpy
+pandas
+Pillow
+scikit-learn==1.9.1
+threadpoolctl
+transformers==4.57.3
+sentencepiece
+safetensors
+python-pptx
+matplotlib
